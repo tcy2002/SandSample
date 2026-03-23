@@ -667,7 +667,7 @@ MonoBehaviour:
   targetRenderer: {fileID: 1344725507}
   heightMapProperty: _RuntimeDist
   collapseValue: 0.1
-  recoverDelay: 3
+  recoverDelay: 30
   footprintThreshold: 0.01
   _runtimeHeightMap: {fileID: 0}
 --- !u!4 &1565141889
